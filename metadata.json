@@ -1,0 +1,8 @@
+{
+  "name": "ROLL IT",
+  "description": "ROLL IT — 3D arcade obstacle course mobile game with 8 worlds, 24 levels, endless mode, 21 collectible balls, upgrades, and full physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

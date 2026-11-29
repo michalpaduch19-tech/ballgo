@@ -1,0 +1,1879 @@
+# ROLL IT — ULTRA COMPLETE GAME DESIGN DOCUMENT
+## KOMPLETNA SPECYFIKACJA GRY MOBILNEJ
+
+---
+
+# 1. GŁÓWNE POLECENIE
+
+Stwórz kompletną, profesjonalną, dopracowaną i rzeczywiście grywalną grę mobilną o nazwie ROLL IT.
+
+ROLL IT to trójwymiarowa gra zręcznościowa, w której gracz kontroluje kulkę poruszającą się po unoszących się torach, omija przeszkody, zbiera monety, odblokowuje nowe kulki, ulepszenia, światy, poziomy, osiągnięcia i nagrody.
+
+Gra ma wyglądać jak dopracowany produkt mobilny, a nie jak prosty prototyp.
+
+Nie twórz jedynie wizualnej makiety. Wszystkie najważniejsze przyciski, menu, mechaniki, sklep, ustawienia, poziomy, system monet, zapis, progresja, sterowanie, kolizje i interakcje muszą rzeczywiście działać.
+
+Nie umieszczaj elementów, które wyglądają na działające, ale nie mają żadnej funkcjonalności.
+
+Jeśli jakaś funkcja jest zbyt trudna do stworzenia w pierwszej wersji, pomiń ją lub oznacz jako niedostępną, zamiast tworzyć atrapę.
+
+---
+
+# 2. INFORMACJE O GRZE
+
+Nazwa: ROLL IT.
+
+Gatunek: 3D Arcade, Skill Game, Obstacle Course.
+
+Platformy: Android, iOS oraz możliwość testowania na komputerze.
+
+Orientacja: Pionowa, 9:16.
+
+Styl: Stylizowane 3D, kolorowy, nowoczesny, futurystyczny, minimalistyczny.
+
+Sterowanie: Dotykowe, przesuwanie palcem w lewo i prawo.
+
+Model gry: Darmowa rozgrywka z opcjonalnymi kosmetycznymi elementami, bez konieczności kupowania czegokolwiek.
+
+Języki początkowe: Polski i angielski.
+
+Priorytet: Płynność, wygodne sterowanie, czytelność, grywalność, jakość grafiki i dobrze zaprojektowana progresja.
+
+---
+
+# 3. FILOZOFIA PROJEKTOWANIA
+
+Gra ma opierać się na następujących zasadach:
+
+- Rozgrywka ma być przyjemna od pierwszych sekund.
+- Sterowanie musi być proste do nauczenia.
+- Poziomy muszą być uczciwe.
+- Przeszkody muszą być czytelne.
+- Gracz musi mieć możliwość reagowania.
+- Gra ma mieć dużą różnorodność.
+- Interfejs musi być profesjonalny.
+- Każdy ekran ma być dopracowany.
+- Gra ma mieć dobrą wydajność.
+- Wszystkie funkcje mają działać.
+- Progresja ma być satysfakcjonująca.
+- Nagrody nie mogą być sztucznie ograniczane.
+- Nie stosuj obowiązkowych zakupów.
+- Nie stosuj pay-to-win.
+- Nie zmuszaj gracza do oglądania reklam.
+- Gra musi działać offline w podstawowym zakresie.
+
+---
+
+# 4. IDENTYFIKACJA WIZUALNA
+
+## 4.1. Logo
+
+Stwórz profesjonalne logo ROLL IT.
+
+Logo:
+- Nowoczesne.
+- Czytelne.
+- Zaokrąglone.
+- Lekko futurystyczne.
+- Kolorowe.
+- Minimalistyczne.
+- Dostosowane do małego ekranu.
+
+Można wykorzystać motyw kulki w literze O.
+
+Logo powinno mieć:
+- Wersję główną.
+- Wersję monochromatyczną.
+- Wersję na ciemnym tle.
+- Wersję na jasnym tle.
+- Wersję ikonową.
+
+## 4.2. Paleta kolorów
+
+Główne kolory:
+
+- Midnight Blue: #17253D.
+- Sky Blue: #567BFA.
+- Purple: #8A5CF6.
+- Gold: #FFD45A.
+- Mint: #52D6A0.
+- Coral: #FF6577.
+- White: #FFFFFF.
+- Soft Gray: #DCE3EA.
+
+Każdy kolor powinien mieć zastosowanie.
+
+Niebieski:
+- Główne przyciski.
+- Aktywne zakładki.
+- Akcenty.
+
+Fiolet:
+- Dodatkowe elementy.
+- Efekty.
+- Wybrane przedmioty.
+
+Złoty:
+- Monety.
+- Nagrody.
+- Rekordy.
+- Rzadkie przedmioty.
+
+Zielony:
+- Sukces.
+- Ukończenie.
+- Potwierdzenie.
+
+Czerwony:
+- Ostrzeżenia.
+- Błędy.
+- Niebezpieczeństwo.
+
+## 4.3. Typografia
+
+Użyj nowoczesnej, czytelnej typografii.
+
+Nagłówki:
+- Mocne.
+- Krótkie.
+- Czytelne.
+- Wyraźne.
+
+Tekst:
+- Dobrze kontrastujący.
+- Nie za mały.
+- Czytelny na telefonie.
+
+Liczby:
+- Czytelne.
+- Wyraźne.
+- Z odpowiednią szerokością.
+
+## 4.4. Styl UI
+
+- Zaokrąglone karty.
+- Zaokrąglone przyciski.
+- Subtelne gradienty.
+- Delikatne cienie.
+- Spójne odstępy.
+- Proste ikony.
+- Minimalistyczny design.
+- Płynne animacje.
+- Brak niepotrzebnych elementów.
+- Dobrze zaprojektowane hierarchie.
+
+---
+
+# 5. GRAFIKA 3D
+
+Stwórz wysokiej jakości stylizowaną grafikę 3D.
+
+## 5.1. Modele
+
+Gra powinna posiadać:
+
+- Kulki.
+- Tory.
+- Platformy.
+- Rampy.
+- Przeszkody.
+- Monety.
+- Dekoracje.
+- Elementy świata.
+- Efekty wizualne.
+- Platformy startowe.
+- Platformy końcowe.
+- Elementy mechaniczne.
+- Elementy środowiskowe.
+
+## 5.2. Materiały
+
+Stwórz materiały:
+
+- Matowe.
+- Metaliczne.
+- Neonowe.
+- Złote.
+- Lodowe.
+- Gumowe.
+- Kryształowe.
+- Futurystyczne.
+- Naturalne.
+
+Materiały powinny być zoptymalizowane pod urządzenia mobilne.
+
+## 5.3. Oświetlenie
+
+Zastosuj:
+
+- Światło główne.
+- Światło ambientowe.
+- Delikatne światło odbite.
+- Oświetlenie dekoracyjne.
+- Subtelne cienie.
+- Oświetlenie kulki.
+
+Nie stosuj nadmiernej liczby dynamicznych źródeł światła.
+
+## 5.4. Efekty
+
+- Bloom.
+- Delikatne cząsteczki.
+- Subtelne motion blur.
+- Efekty zbierania.
+- Efekty aktywacji.
+- Delikatne refleksy.
+- Światło dekoracyjne.
+- Efekty środowiskowe.
+
+Wszystkie efekty powinny mieć możliwość ograniczenia w ustawieniach grafiki.
+
+---
+
+# 6. KULKA
+
+## 6.1. Model
+
+Kulka musi być rzeczywistym obiektem 3D.
+
+Posiada:
+- Model.
+- Collider.
+- Materiał.
+- Fizykę.
+- Animację toczenia.
+- Efekty.
+- Możliwość zmiany skórki.
+
+## 6.2. Fizyka
+
+Kulka powinna:
+- Toczyć się po torze.
+- Reagować na grawitację.
+- Reagować na rampy.
+- Reagować na zakręty.
+- Reagować na powierzchnie.
+- Zachowywać odpowiednią prędkość.
+- Nie przenikać przez przeszkody.
+- Nie drgać bez powodu.
+- Nie teleportować się.
+- Nie zatrzymywać się w nienaturalny sposób.
+
+## 6.3. Animacja
+
+Kulka:
+- Obraca się zgodnie z ruchem.
+- Reaguje na zmianę kierunku.
+- Delikatnie odbija się w odpowiednich sytuacjach.
+- Reaguje na powierzchnię.
+- Może posiadać ślad.
+- Może posiadać efekt kosmetyczny.
+
+## 6.4. Ślad
+
+Ślad jest opcjonalny.
+
+Może być:
+- Neonowy.
+- Iskrzący.
+- Dymny.
+- Kryształowy.
+- Kolorowy.
+- Gwiezdny.
+
+Ślad nie powinien zasłaniać toru.
+
+---
+
+# 7. STEROWANIE
+
+## 7.1. Podstawowe sterowanie
+
+Gracz steruje kulką poprzez przesuwanie palcem po ekranie.
+
+- Przesunięcie w lewo przesuwa kulkę w lewo.
+- Przesunięcie w prawo przesuwa kulkę w prawo.
+- Kulka automatycznie porusza się do przodu.
+- Gracz nie musi naciskać przycisku przyspieszenia.
+- Sterowanie musi być responsywne.
+- Sterowanie musi działać niezależnie od rozdzielczości.
+
+## 7.2. Parametry
+
+Dodaj:
+- Czułość.
+- Prędkość boczna.
+- Przyspieszenie.
+- Bezwładność.
+- Stabilizacja.
+- Wspomaganie.
+
+## 7.3. Ustawienia sterowania
+
+Czułość:
+- Niska.
+- Normalna.
+- Wysoka.
+
+Opcjonalny suwak:
+- 0–100.
+
+Wspomaganie:
+- Wyłączone.
+- Delikatne.
+- Normalne.
+
+## 7.4. Alternatywy
+
+Opcjonalnie:
+- Wirtualny joystick.
+- Przeciąganie.
+- Sterowanie położeniem palca.
+
+Nie pokazuj niedziałających metod sterowania.
+
+---
+
+# 8. KAMERA
+
+Stwórz kamerę trzecioosobową.
+
+Kamera:
+- Podąża za kulką.
+- Pokazuje tor przed kulką.
+- Nie zasłania przeszkód.
+- Zachowuje stabilność.
+- Płynnie reaguje.
+- Nie wykonuje gwałtownych ruchów.
+- Nie powoduje dyskomfortu.
+
+## Parametry
+
+- Odległość.
+- Wysokość.
+- Kąt.
+- Płynność.
+- Intensywność drgań.
+- Dynamiczne zbliżenie.
+
+## Kamera menu
+
+- Kulka na platformie.
+- Delikatny obrót.
+- Powolny ruch kamery.
+- Tło świata.
+- Subtelne dekoracje.
+
+---
+
+# 9. TOR
+
+## 9.1. Budowa
+
+Tor składa się z:
+
+- Prostych odcinków.
+- Zakrętów.
+- Ramp.
+- Platform.
+- Mostów.
+- Wąskich fragmentów.
+- Szerokich fragmentów.
+- Platform ruchomych.
+- Platform obrotowych.
+- Punktów kontrolnych.
+- Sekcji bonusowych.
+
+## 9.2. Zasady
+
+- Tor musi być czytelny.
+- Krawędzie muszą być widoczne.
+- Kolizje muszą działać.
+- Tor musi być stabilny.
+- Nie powinien powodować przypadkowego spadania.
+- Trasy muszą być testowane.
+- Każdy poziom musi być możliwy do ukończenia.
+
+## 9.3. Krawędzie
+
+Dodaj:
+- Delikatne oznaczenia.
+- Kolorystyczne akcenty.
+- Opcjonalne barierki na łatwiejszych poziomach.
+- Wyraźne granice.
+
+Barierki mogą być częścią wybranych światów.
+
+---
+
+# 10. PRZESZKODY
+
+## 10.1. Statyczne
+
+- Bloki.
+- Ściany.
+- Bariery.
+- Słupki.
+- Elementy dekoracyjne.
+- Przeszkody wymagające zmiany toru ruchu.
+
+## 10.2. Ruchome
+
+- Przesuwające się platformy.
+- Obracające się bariery.
+- Mechaniczne elementy.
+- Ruchome bloki.
+- Platformy zmieniające położenie.
+
+## 10.3. Środowiskowe
+
+- Dziury.
+- Rozdzielone platformy.
+- Wąskie sekcje.
+- Śliskie powierzchnie.
+- Rampy.
+- Strefy przyspieszenia.
+
+## 10.4. Balans
+
+Każda przeszkoda:
+- Musi być widoczna.
+- Musi mieć odpowiedni czas reakcji.
+- Musi być możliwa do ominięcia.
+- Nie może pojawić się w nieuczciwy sposób.
+- Nie może zasłaniać innych przeszkód.
+
+---
+
+# 11. SPECJALNE POWIERZCHNIE
+
+## 11.1. Standard
+
+Normalne tarcie.
+
+## 11.2. Lód
+
+- Mniejsze tarcie.
+- Większa bezwładność.
+- Błękitny wygląd.
+- Delikatny efekt.
+
+## 11.3. Boost
+
+- Kontrolowane przyspieszenie.
+- Widoczny efekt.
+- Dźwięk.
+- Nie powoduje niekontrolowanego ruchu.
+
+## 11.4. Spowolnienie
+
+- Zmniejsza prędkość.
+- Ma widoczny kolor.
+- Nie powinno być frustrujące.
+
+## 11.5. Sprężysta
+
+- Odbicie.
+- Animacja.
+- Dźwięk.
+- Czytelne oznaczenie.
+
+## 11.6. Magnetyczna
+
+Może wpływać na monety lub elementy specjalne.
+
+---
+
+# 12. MONETY
+
+## 12.1. Model
+
+Moneta:
+- Ma model 3D.
+- Obraca się.
+- Ma złoty materiał.
+- Ma delikatny błysk.
+- Jest widoczna z daleka.
+
+## 12.2. Zbieranie
+
+Po zebraniu:
+- Moneta znika.
+- Odtwarzany jest dźwięk.
+- Pojawia się błysk.
+- Licznik się aktualizuje.
+- Opcjonalnie pojawia się +1.
+
+## 12.3. Rozmieszczenie
+
+Monety:
+- Nie powinny tworzyć niemożliwych sytuacji.
+- Mogą tworzyć ścieżki.
+- Mogą zachęcać do wykonywania manewrów.
+- Mogą pojawiać się w sekcjach bonusowych.
+
+## 12.4. Waluta
+
+Monety służą do:
+- Kupowania kulek.
+- Kupowania kosmetyków.
+- Ulepszania.
+- Odblokowywania wybranych elementów.
+
+---
+
+# 13. SKLEP
+
+## 13.1. Główny ekran
+
+Sklep zawiera:
+
+- Tytuł.
+- Licznik monet.
+- Przycisk powrotu.
+- Zakładki.
+- Karty.
+- Podgląd.
+- Informacje o przedmiotach.
+
+## 13.2. Zakładki
+
+- Kulki.
+- Ślady.
+- Efekty.
+- Motywy.
+
+## 13.3. Karta przedmiotu
+
+Każda karta:
+- Obraz.
+- Nazwa.
+- Opis.
+- Cena.
+- Status.
+- Przycisk.
+
+## 13.4. Status
+
+- Dostępny.
+- Zablokowany.
+- Kupiony.
+- Wyposażony.
+
+## 13.5. Kupowanie
+
+1. Kliknij Kup.
+2. Sprawdź saldo.
+3. Sprawdź status przedmiotu.
+4. Odejmij walutę.
+5. Odblokuj przedmiot.
+6. Zapisz dane.
+7. Aktualizuj UI.
+8. Wyświetl potwierdzenie.
+
+Jeśli gracz nie ma wystarczającej ilości monet:
+- Nie odejmuj waluty.
+- Nie odblokowuj.
+- Pokaż komunikat.
+
+## 13.6. Podgląd
+
+Podgląd 3D:
+- Obraca się powoli.
+- Można opcjonalnie obracać palcem.
+- Zmienia materiał.
+- Pokazuje efekt.
+
+## 13.7. Wyposażanie
+
+- Wybór przedmiotu.
+- Wyposażenie.
+- Zapis.
+- Aktualizacja menu.
+- Aktualizacja rozgrywki.
+
+---
+
+# 14. KOLEKCJA KULEK
+
+Stwórz ekran kolekcji.
+
+Każda kulka:
+- Ma nazwę.
+- Ma wygląd.
+- Ma opis.
+- Ma rzadkość.
+- Ma status.
+- Ma podgląd.
+- Może być wyposażona.
+
+## Kulki
+
+### BASIC
+Zwykła kulka.
+
+### NEON
+Kulka ze świecącymi elementami.
+
+### FIRE
+Kulka z subtelnym efektem ognia.
+
+### ICE
+Kulka o lodowej powierzchni.
+
+### GOLD
+Kulka w złotym kolorze.
+
+### GALAXY
+Kulka z kosmicznym motywem.
+
+### RAINBOW
+Kulka z kolorowym gradientem.
+
+### CRYSTAL
+Kulka przypominająca kryształ.
+
+### CYBER
+Kulka z futurystycznym wzorem.
+
+### METEOR
+Kulka inspirowana meteorami.
+
+### OCEAN
+Kulka z motywem oceanu.
+
+### SHADOW
+Kulka z ciemnym, eleganckim wyglądem.
+
+### LIME
+Kulka w intensywnych kolorach zieleni.
+
+### PINK
+Kulka w różowym stylu.
+
+### SOLAR
+Kulka inspirowana słońcem.
+
+### MOON
+Kulka z motywem księżyca.
+
+### VOID
+Kulka z abstrakcyjnym ciemnym motywem.
+
+### PIXEL
+Kulka w stylu pikselowym.
+
+### TOXIC
+Kulka w zielonym futurystycznym stylu.
+
+### CANDY
+Kulka inspirowana cukierkami.
+
+### MARBLE
+Kulka z marmurowym wzorem.
+
+## Rzadkości
+
+- Common.
+- Uncommon.
+- Rare.
+- Epic.
+- Legendary.
+
+Rzadkość powinna mieć kolor oznaczenia, ale nie powinna wpływać na podstawową fizykę kulki.
+
+---
+
+# 15. ULEPSZENIA
+
+## 15.1. MAGNES
+
+Przyciąga monety.
+
+Poziomy:
+- 1: podstawowy zasięg.
+- 2: większy zasięg.
+- 3: lepszy zasięg.
+- 4: dłuższe działanie.
+- 5: maksymalna konfiguracja.
+
+## 15.2. TARCZA
+
+Chroni przed określonym błędem.
+
+- Widoczna.
+- Ograniczona.
+- Jednorazowa lub czasowa.
+- Ma efekt aktywacji.
+- Ma efekt zakończenia.
+
+## 15.3. BOOST
+
+- Krótkie przyspieszenie.
+- Odpowiedni dźwięk.
+- Efekt.
+- Czytelne oznaczenie.
+
+## 15.4. BONUS MONET
+
+Zwiększa ilość monet zdobywanych w rozsądnych granicach.
+
+## 15.5. ULEPSZENIA
+
+Każde ulepszenie:
+- Ma poziom.
+- Ma maksymalny poziom.
+- Ma cenę.
+- Ma opis.
+- Ma widoczny efekt.
+- Ma zapis.
+
+Nie wymagaj ulepszeń do ukończenia poziomów.
+
+---
+
+# 16. POZIOMY
+
+## 16.1. System
+
+Każdy poziom:
+- Ma numer.
+- Ma nazwę.
+- Ma świat.
+- Ma trudność.
+- Ma nagrodę.
+- Ma cel.
+- Ma status.
+- Ma gwiazdki.
+
+## 16.2. Odblokowywanie
+
+- Po ukończeniu poziomu odblokuj następny.
+- Nie odblokuj poziomów bez wymaganych warunków.
+- Zapisuj postęp.
+- Pokazuj status.
+
+## 16.3. Gwiazdki
+
+1 gwiazdka:
+Ukończenie poziomu.
+
+2 gwiazdki:
+Ukończenie poziomu i spełnienie podstawowego dodatkowego celu.
+
+3 gwiazdki:
+Ukończenie poziomu oraz spełnienie ambitniejszego celu.
+
+Cele powinny być widoczne przed rozpoczęciem.
+
+## 16.4. Mapa
+
+Mapa:
+- Pokazuje poziomy.
+- Pokazuje numery.
+- Pokazuje status.
+- Pokazuje gwiazdki.
+- Pokazuje świat.
+- Pokazuje progres.
+- Pozwala wybierać odblokowane poziomy.
+
+---
+
+# 17. ŚWIATY
+
+## 17.1. SKY WORLD
+
+Kolory:
+- Błękit.
+- Biały.
+- Pastelowe kolory.
+
+Elementy:
+- Chmury.
+- Wyspy.
+- Podniebne platformy.
+- Delikatne dekoracje.
+- Jasne tło.
+
+## 17.2. NEON WORLD
+
+Kolory:
+- Fiolet.
+- Róż.
+- Cyjan.
+- Niebieski.
+
+Elementy:
+- Neonowe platformy.
+- Futurystyczne dekoracje.
+- Świecące krawędzie.
+- Mechaniczne elementy.
+
+## 17.3. LAVA WORLD
+
+Kolory:
+- Pomarańcz.
+- Czerwony.
+- Żółty.
+- Ciemne tło.
+
+Elementy:
+- Skały.
+- Lawa.
+- Wulkany.
+- Gorące powierzchnie.
+- Ciepłe światło.
+
+## 17.4. ICE WORLD
+
+Kolory:
+- Błękit.
+- Biały.
+- Jasny fiolet.
+
+Elementy:
+- Kryształy.
+- Lodowe platformy.
+- Śnieg.
+- Zamarznięte dekoracje.
+
+## 17.5. SPACE WORLD
+
+Kolory:
+- Granat.
+- Fiolet.
+- Róż.
+- Cyjan.
+
+Elementy:
+- Planety.
+- Gwiazdy.
+- Nebule.
+- Kosmiczne platformy.
+- Asteroidy.
+
+## 17.6. NATURE WORLD
+
+Kolory:
+- Zieleń.
+- Błękit.
+- Naturalne kolory.
+
+Elementy:
+- Rośliny.
+- Drzewa.
+- Wodospady.
+- Naturalne platformy.
+- Wyspy.
+
+## 17.7. CANDY WORLD
+
+Kolory:
+- Róż.
+- Pastelowy błękit.
+- Fiolet.
+- Jasny żółty.
+
+Elementy:
+- Cukierkowe platformy.
+- Dekoracje przypominające słodycze.
+- Kolorowe przeszkody.
+- Fantazyjne otoczenie.
+
+## 17.8. DESERT WORLD
+
+Kolory:
+- Pomarańcz.
+- Piaskowy.
+- Czerwony.
+- Złoty.
+
+Elementy:
+- Piaskowe platformy.
+- Skały.
+- Kryształy.
+- Dekoracje pustynne.
+
+Każdy świat powinien mieć własne:
+- Tło.
+- Materiały.
+- Dekoracje.
+- Kolory.
+- Muzykę.
+- Efekty.
+- Przeszkody tematyczne.
+
+---
+
+# 18. TRYB ENDLESS
+
+## 18.1. Cel
+
+Przetrwać jak najdłużej i uzyskać jak największy dystans.
+
+## 18.2. Generator
+
+Generator:
+- Łączy kompatybilne fragmenty.
+- Nie tworzy niemożliwych układów.
+- Unika powtarzalności.
+- Stopniowo zwiększa trudność.
+- Uwzględnia prędkość.
+- Uwzględnia czas reakcji.
+- Uwzględnia szerokość toru.
+
+## 18.3. Fragmenty
+
+- Proste.
+- Zakręty.
+- Rampy.
+- Monety.
+- Przeszkody.
+- Platformy.
+- Sekcje bonusowe.
+- Sekcje trudniejsze.
+
+## 18.4. Dystans
+
+Dystans:
+- Aktualizuje się.
+- Jest widoczny.
+- Zapisuje rekord.
+- Jest prezentowany po zakończeniu.
+
+## 18.5. Trudność
+
+Trudność może wzrastać przez:
+- Zmiany układów.
+- Większą różnorodność.
+- Węższe odcinki.
+- Złożone kombinacje.
+- Zmiany tempa.
+
+Nie zwiększaj trudności przez nieuczciwe, nagłe sytuacje.
+
+---
+
+# 19. MENU GŁÓWNE
+
+## 19.1. Układ
+
+Góra:
+- Logo.
+- Monety.
+- Ustawienia.
+
+Środek:
+- Kulka 3D.
+- Platforma.
+- Tło.
+- Dekoracje.
+
+Dół:
+- GRAJ.
+- POZIOMY.
+- SKLEP.
+- KULKI.
+- ULEPSZENIA.
+
+Dodatkowe:
+- Osiągnięcia.
+- Wyzwania.
+- Statystyki.
+
+## 19.2. Kulka w menu
+
+- Powoli obraca się.
+- Ma odpowiednie oświetlenie.
+- Jest wyświetlana na platformie.
+- Można ją zmienić.
+- Ma delikatną animację.
+
+## 19.3. Przycisk GRAJ
+
+Otwiera wybór trybu lub rozpoczyna wybrany tryb.
+
+## 19.4. POZIOMY
+
+Otwiera mapę poziomów.
+
+## 19.5. SKLEP
+
+Otwiera sklep.
+
+## 19.6. KULKI
+
+Otwiera kolekcję.
+
+## 19.7. ULEPSZENIA
+
+Otwiera ekran ulepszeń.
+
+## 19.8. USTAWIENIA
+
+Otwiera ustawienia.
+
+## 19.9. Animacje
+
+- Płynne.
+- Krótkie.
+- Spójne.
+- Nie blokują interfejsu.
+- Możliwe do ograniczenia.
+
+---
+
+# 20. HUD
+
+HUD podczas rozgrywki:
+
+Góra:
+- Dystans.
+- Monety.
+- Pauza.
+
+Dodatkowe:
+- Ulepszenia.
+- Czas działania.
+- Numer poziomu.
+- Progres.
+
+HUD:
+- Nie zasłania toru.
+- Nie zasłania przeszkód.
+- Jest czytelny.
+- Jest responsywny.
+- Dostosowuje się do różnych ekranów.
+
+---
+
+# 21. MENU PAUZY
+
+Po kliknięciu pauzy:
+
+- Zatrzymaj kulkę.
+- Zatrzymaj przeszkody.
+- Zatrzymaj licznik.
+- Zatrzymaj aktywne efekty czasowe.
+- Zatrzymaj animacje gameplayowe.
+- Przycisz muzykę.
+
+Przyciski:
+
+WZNÓW.
+RESTART.
+USTAWIENIA.
+MENU.
+
+## Wznów
+
+Wznawia rozgrywkę.
+
+## Restart
+
+Restartuje poziom.
+
+## Ustawienia
+
+Otwiera ustawienia.
+
+## Menu
+
+Wraca do menu.
+
+Jeśli aktualna rozgrywka nie jest ukończona, nie zapisuj jej jako ukończonego poziomu.
+
+---
+
+# 22. GAME OVER
+
+Po zakończeniu rozgrywki pokaż:
+
+- GAME OVER.
+- Wynik.
+- Dystans.
+- Monety.
+- Rekord.
+- Informację o nowym rekordzie.
+- GRAJ PONOWNIE.
+- MENU.
+- STATYSTYKI.
+
+## Animacje
+
+- Płynne pojawienie się panelu.
+- Delikatne przyciemnienie.
+- Animacja licznika.
+- Efekt nowego rekordu.
+
+## GRAJ PONOWNIE
+
+Rozpoczyna nową rozgrywkę.
+
+## MENU
+
+Wraca do menu głównego.
+
+## STATYSTYKI
+
+Pokazuje dane rozgrywki.
+
+---
+
+# 23. EKRAN ZWYCIĘSTWA
+
+Po ukończeniu poziomu:
+
+- POZIOM UKOŃCZONY.
+- Numer poziomu.
+- Wynik.
+- Monety.
+- Gwiazdki.
+- Cele.
+- Nagrody.
+- NASTĘPNY POZIOM.
+- POWTÓRZ.
+- MENU.
+
+## Animacje
+
+- Konfetti.
+- Gwiazdki.
+- Licznik.
+- Panel.
+- Delikatne efekty.
+
+---
+
+# 24. USTAWIENIA
+
+## 24.1. AUDIO
+
+- Muzyka ON/OFF.
+- Głośność muzyki.
+- Efekty ON/OFF.
+- Głośność efektów.
+- Wibracje ON/OFF.
+
+## 24.2. GRAFIKA
+
+- Niska.
+- Średnia.
+- Wysoka.
+- Automatyczna.
+
+Dodatkowe:
+- Cienie.
+- Efekty świetlne.
+- Cząsteczki.
+- Motion blur.
+- Limit FPS.
+- Rozdzielczość.
+
+## 24.3. STEROWANIE
+
+- Czułość.
+- Wspomaganie.
+- Bezwładność.
+- Odwrócenie kierunku.
+- Metoda sterowania.
+
+## 24.4. DOSTĘPNOŚĆ
+
+- Ograniczenie animacji.
+- Zwiększony kontrast.
+- Czytelniejszy tekst.
+- Mniejsza liczba efektów.
+- Oznaczenia przeszkód.
+
+## 24.5. JĘZYK
+
+- Polski.
+- English.
+
+Zmiana języka powinna zmieniać wszystkie elementy UI.
+
+## 24.6. INFORMACJE
+
+- Nazwa.
+- Wersja.
+- Informacje o twórcach.
+- Licencje.
+- Polityka prywatności, jeśli wymagana.
+
+## 24.7. RESET
+
+Reset ustawień.
+
+Reset postępu.
+
+Reset postępu musi wymagać potwierdzenia.
+
+---
+
+# 25. SYSTEM OSIĄGNIĘĆ
+
+Stwórz kompletny system osiągnięć.
+
+Każde osiągnięcie:
+- Ma nazwę.
+- Ma ikonę.
+- Ma opis.
+- Ma progres.
+- Ma nagrodę.
+- Ma status.
+- Ma zapis.
+
+## Osiągnięcia
+
+PIERWSZY KROK:
+Ukończ pierwszy poziom.
+
+KOLEKCJONER:
+Zbierz określoną liczbę monet.
+
+DŁUGI DYSTANS:
+Przebyj określony dystans.
+
+BEZ BŁĘDU:
+Ukończ wybrany poziom bez spadnięcia.
+
+KUPUJĄCY:
+Odblokuj pierwszą kulkę.
+
+EKSPLORATOR:
+Odblokuj nowy świat.
+
+MISTRZ:
+Ukończ określoną liczbę poziomów.
+
+PERFEKCJONISTA:
+Zdobądź trzy gwiazdki na wybranych poziomach.
+
+WETERAN:
+Zagraj określoną liczbę rozgrywek.
+
+KOLEKCJA:
+Odblokuj kilka różnych kulek.
+
+## Odbieranie
+
+- Automatyczne odblokowanie.
+- Informacja.
+- Nagroda.
+- Zapis.
+- Aktualizacja UI.
+
+---
+
+# 26. CODZIENNE WYZWANIA
+
+Dodaj codzienne wyzwania.
+
+Przykłady:
+
+- Zbierz 50 monet.
+- Ukończ 2 poziomy.
+- Przebyj określony dystans.
+- Zbierz monety w jednej rozgrywce.
+- Ukończ poziom.
+- Użyj ulepszenia.
+- Ukończ poziom bez użycia tarczy.
+
+## System
+
+- Kilka aktywnych wyzwań.
+- Progres.
+- Nagrody.
+- Odbieranie.
+- Zapis.
+
+Jeżeli wyzwania działają lokalnie, nie udawaj synchronizacji serwerowej.
+
+---
+
+# 27. STATYSTYKI
+
+Ekran statystyk:
+
+- Łączny dystans.
+- Najlepszy dystans.
+- Łączna liczba monet.
+- Liczba zebranych monet.
+- Liczba ukończonych poziomów.
+- Liczba odblokowanych światów.
+- Liczba rozgrywek.
+- Najlepszy wynik.
+- Liczba kulek.
+- Liczba osiągnięć.
+- Czas gry.
+
+Statystyki powinny być aktualizowane automatycznie.
+
+---
+
+# 28. SAMOUCZEK
+
+## ETAP 1
+
+„Przesuwaj palcem w lewo i prawo, aby sterować kulką.”
+
+## ETAP 2
+
+„Zbieraj monety, aby odblokowywać nowe przedmioty.”
+
+## ETAP 3
+
+„Omijaj przeszkody i uważaj na krawędzie.”
+
+## ETAP 4
+
+„Możesz zatrzymać grę za pomocą przycisku pauzy.”
+
+## ETAP 5
+
+„Powodzenia! Spróbuj dotrzeć jak najdalej.”
+
+Samouczek:
+- Interaktywny.
+- Krótki.
+- Możliwy do pominięcia.
+- Możliwy do ponownego uruchomienia.
+- Nie powinien blokować sterowania.
+
+---
+
+# 29. AUDIO
+
+## Efekty dźwiękowe
+
+- Kliknięcie.
+- Moneta.
+- Kupowanie.
+- Wyposażanie.
+- Ulepszanie.
+- Boost.
+- Magnes.
+- Tarcza.
+- Spadnięcie.
+- Zwycięstwo.
+- Game Over.
+- Osiągnięcie.
+
+## Muzyka
+
+- Menu.
+- Sky.
+- Neon.
+- Lava.
+- Ice.
+- Space.
+- Nature.
+- Candy.
+- Desert.
+
+## Zasady
+
+- Muzyka nie powinna przeszkadzać.
+- Efekty powinny być krótkie.
+- Nie powinny się nadmiernie nakładać.
+- Dźwięki powinny być legalnie używane.
+- Użytkownik może wyłączyć dźwięk.
+
+---
+
+# 30. ANIMACJE
+
+## Kulka
+
+- Toczenie.
+- Odbicie.
+- Zmiana kierunku.
+- Zbieranie.
+- Aktywacja ulepszenia.
+- Spadanie.
+
+## UI
+
+- Kliknięcia.
+- Otwieranie.
+- Zamykanie.
+- Zmiana zakładek.
+- Kupowanie.
+- Wyposażanie.
+- Ulepszanie.
+- Przejścia.
+
+## Świat
+
+- Chmury.
+- Dekoracje.
+- Światła.
+- Elementy mechaniczne.
+- Środowisko.
+
+Animacje muszą być płynne i zoptymalizowane.
+
+---
+
+# 31. ZAPIS
+
+Zapisuj:
+
+- Monety.
+- Kulki.
+- Wyposażoną kulkę.
+- Odblokowane przedmioty.
+- Ulepszenia.
+- Poziomy.
+- Gwiazdki.
+- Światy.
+- Osiągnięcia.
+- Statystyki.
+- Rekordy.
+- Ustawienia.
+- Wyzwania.
+
+## Zasady
+
+- Zapisuj po istotnych zdarzeniach.
+- Nie zapisuj tylko po zamknięciu.
+- Obsługuj błędy.
+- Nie nadpisuj przypadkowo.
+- Zachowuj wersję zapisu.
+- Obsługuj uszkodzony zapis.
+- Nie obiecuj synchronizacji, jeśli jej nie ma.
+
+---
+
+# 32. OPTymalizacja
+
+## 32.1. GPU
+
+- Ogranicz dynamiczne światła.
+- Ogranicz efekty.
+- Ogranicz rozdzielczość w razie potrzeby.
+- Używaj odpowiednich materiałów.
+
+## 32.2. CPU
+
+- Ogranicz liczbę aktywnych obiektów.
+- Ogranicz zbędne obliczenia.
+- Ogranicz niepotrzebne aktualizacje.
+- Optymalizuj generator.
+
+## 32.3. Pamięć
+
+- Ogranicz rozmiar tekstur.
+- Reużywaj obiekty.
+- Usuwaj niepotrzebne obiekty.
+- Ogranicz efekty.
+
+## 32.4. FPS
+
+Preferuj:
+- 60 FPS.
+- 30 FPS na słabszych urządzeniach.
+- 120 FPS na kompatybilnych urządzeniach.
+
+## 32.5. Telefony
+
+- Obsługuj różne rozdzielczości.
+- Obsługuj różne proporcje.
+- Obsługuj bezpieczne obszary.
+- Nie umieszczaj ważnych elementów przy krawędzi.
+- Obsługuj minimalizowanie aplikacji.
+
+---
+
+# 33. SYSTEM NAWIGACJI
+
+MENU GŁÓWNE:
+
+- Graj.
+- Poziomy.
+- Sklep.
+- Kulki.
+- Ulepszenia.
+- Osiągnięcia.
+- Statystyki.
+- Wyzwania.
+- Ustawienia.
+
+Każdy ekran:
+- Ma czytelny tytuł.
+- Ma przycisk powrotu.
+- Ma spójny styl.
+- Ma działające przyciski.
+- Nie blokuje nawigacji.
+
+---
+
+# 34. SYSTEM UI
+
+Stwórz wspólny system interfejsu.
+
+Każdy przycisk:
+- Ma stan normalny.
+- Ma stan aktywny.
+- Ma stan kliknięcia.
+- Ma stan zablokowany.
+- Ma odpowiednią animację.
+
+Każda karta:
+- Ma spójny styl.
+- Ma odpowiedni odstęp.
+- Ma czytelny tekst.
+- Ma odpowiednie wyróżnienie.
+
+Każdy panel:
+- Ma odpowiednie tło.
+- Ma marginesy.
+- Ma czytelne elementy.
+- Ma spójne animacje.
+
+Nie twórz przypadkowych stylów dla poszczególnych ekranów.
+
+---
+
+# 35. BALANS
+
+## Początek
+
+- Szerokie tory.
+- Mało przeszkód.
+- Długie odstępy.
+- Samouczek.
+- Dużo czasu na reakcję.
+
+## Środek
+
+- Więcej przeszkód.
+- Ruchome elementy.
+- Węższe fragmenty.
+- Różne powierzchnie.
+
+## Zaawansowane
+
+- Kombinacje mechanik.
+- Wymagające manewry.
+- Węższe odcinki.
+- Złożone układy.
+
+Każdy poziom musi być możliwy do ukończenia bez ulepszeń.
+
+---
+
+# 36. NAGRODY
+
+Nagrody:
+- Monety.
+- Kulki.
+- Kosmetyki.
+- Osiągnięcia.
+- Odblokowane światy.
+- Gwiazdki.
+
+Nagrody powinny:
+- Być uczciwe.
+- Być czytelne.
+- Być zapisane.
+- Nie być wymuszane zakupami.
+- Nie być ukryte.
+
+---
+
+# 37. SYSTEM POWIADOMIEŃ
+
+Dodaj powiadomienia wewnątrz gry.
+
+Przykłady:
+- +1 MONETA.
+- NOWA KULKA.
+- ULEPSZENIE.
+- NOWE OSIĄGNIĘCIE.
+- NOWY ŚWIAT.
+- NOWY POZIOM.
+- NOWY REKORD.
+
+Powiadomienia:
+- Są krótkie.
+- Nie zasłaniają rozgrywki.
+- Nie blokują sterowania.
+- Mają odpowiednie animacje.
+- Nie pojawiają się zbyt często.
+
+---
+
+# 38. SYSTEM BŁĘDÓW
+
+Obsługuj:
+
+- Błędy zapisu.
+- Błędy ładowania.
+- Błędy przejść.
+- Błędy fizyki.
+- Błędy kolizji.
+- Brak zasobów.
+- Brak waluty.
+- Zablokowane poziomy.
+
+Nie pozwalaj, aby pojedynczy błąd blokował całą grę.
+
+---
+
+# 39. TESTY
+
+## Gameplay
+
+- Sterowanie działa.
+- Kulka reaguje.
+- Kolizje działają.
+- Tor działa.
+- Przeszkody działają.
+- Monety działają.
+- Spadnięcie działa.
+- Restart działa.
+
+## UI
+
+- Każdy przycisk działa.
+- Każdy ekran działa.
+- Każda zakładka działa.
+- Powrót działa.
+- Menu pauzy działa.
+
+## Sklep
+
+- Kupowanie działa.
+- Waluta jest aktualizowana.
+- Przedmioty się odblokowują.
+- Wyposażanie działa.
+- Nie można kupić przedmiotu niedozwolonym sposobem.
+
+## Zapis
+
+- Monety.
+- Poziomy.
+- Kulki.
+- Ustawienia.
+- Osiągnięcia.
+- Statystyki.
+
+## Mobilność
+
+- Pionowy ekran.
+- Różne rozdzielczości.
+- Dotyk.
+- Bezpieczne obszary.
+- Wydajność.
+
+---
+
+# 40. ETAPY PRODUKCJI
+
+## ETAP 1 – CORE
+
+- Kulka.
+- Fizyka.
+- Tor.
+- Kamera.
+- Sterowanie.
+- Kolizje.
+- Monety.
+- Przeszkody.
+- Game Over.
+- Restart.
+
+## ETAP 2 – UI
+
+- Menu.
+- HUD.
+- Pauza.
+- Game Over.
+- Zwycięstwo.
+- Przejścia.
+
+## ETAP 3 – POZIOMY
+
+- Mapa.
+- Światy.
+- Poziomy.
+- Gwiazdki.
+- Odblokowywanie.
+
+## ETAP 4 – SKLEP
+
+- Kulki.
+- Kosmetyki.
+- Ceny.
+- Kupowanie.
+- Wyposażanie.
+
+## ETAP 5 – ULEPSZENIA
+
+- Magnes.
+- Tarcza.
+- Boost.
+- Bonus monet.
+
+## ETAP 6 – USTAWIENIA
+
+- Dźwięk.
+- Grafika.
+- Sterowanie.
+- Dostępność.
+- Język.
+
+## ETAP 7 – DODATKOWE
+
+- Osiągnięcia.
+- Statystyki.
+- Wyzwania.
+- Dodatkowe światy.
+
+## ETAP 8 – POLISHING
+
+- Grafika.
+- Animacje.
+- Dźwięki.
+- Balans.
+- Optymalizacja.
+- Testy.
+
+---
+
+# 41. WYMAGANIA TECHNICZNE
+
+Stwórz projekt w sposób uporządkowany.
+
+Oddziel:
+
+- Gameplay.
+- Fizykę.
+- Sterowanie.
+- UI.
+- Audio.
+- Zapis.
+- Sklep.
+- Progresję.
+- Generowanie poziomów.
+- System osiągnięć.
+- Ustawienia.
+
+Nie umieszczaj całej logiki w jednym ogromnym skrypcie, jeśli można ją rozdzielić.
+
+Używaj czytelnych nazw.
+
+Unikaj duplikowania logiki.
+
+Twórz moduły, które można rozwijać.
+
+Nie usuwaj istniejących działających funkcji podczas dodawania nowych.
+
+---
+
+# 42. WYGLĄD FINALNY
+
+Gra ma wyglądać jak profesjonalna gra mobilna.
+
+Menu:
+- Nowoczesne.
+- Dopracowane.
+- Kolorowe.
+- Minimalistyczne.
+
+Gameplay:
+- Czytelny.
+- Płynny.
+- Responsywny.
+- Przyjemny.
+
+Światy:
+- Różnorodne.
+- Dopracowane.
+- Kolorowe.
+- Własny styl.
+
+Sklep:
+- Czytelny.
+- Przejrzysty.
+- Dobrze zaprojektowany.
+
+Ustawienia:
+- Przejrzyste.
+- Funkcjonalne.
+- Spójne.
+
+---
+
+# 43. OSTATECZNE POLECENIE DLA AI
+
+Na podstawie całej specyfikacji stwórz kompletną grę ROLL IT.
+
+Nie skracaj projektu do prostej makiety.
+
+Nie twórz jedynie menu.
+
+Nie twórz jedynie kulki na pustym torze.
+
+Nie twórz niedziałających przycisków.
+
+Nie twórz atrap sklepu.
+
+Nie twórz atrap ustawień.
+
+Nie twórz atrap osiągnięć.
+
+Nie twórz atrap poziomów.
+
+Zadbaj o rzeczywistą funkcjonalność.
+
+Jeżeli nie możesz stworzyć wszystkiego jednocześnie, podziel projekt na etapy i najpierw stwórz stabilny, kompletny rdzeń gry, a następnie dodawaj kolejne systemy.
+
+Przed dodaniem kolejnego etapu sprawdzaj, czy poprzedni działa.
+
+Nie usuwaj działających funkcji.
+
+Nie zastępuj rzeczywistej logiki statycznymi elementami.
+
+Nie pozostawiaj pustych ekranów.
+
+Nie pozostawiaj przycisków bez działania.
+
+Nie deklaruj ukończenia funkcji, jeśli nie została rzeczywiście zaimplementowana.
+
+## CEL KOŃCOWY
+
+Stwórz ROLL IT jako dopracowaną, kolorową, nowoczesną i grywalną grę mobilną 3D.
+
+Gra ma zawierać:
+
+- Pełną rozgrywkę.
+- Sterowanie dotykowe.
+- Fizyka kulki.
+- Kamerę.
+- Tory.
+- Przeszkody.
+- Monety.
+- Sklep.
+- Kulki.
+- Ulepszenia.
+- Poziomy.
+- Światy.
+- Endless.
+- Osiągnięcia.
+- Statystyki.
+- Wyzwania.
+- Ustawienia.
+- Audio.
+- Animacje.
+- Zapis.
+- Optymalizację.
+- Testowanie.
+
+Wszystko ma być spójne, funkcjonalne, estetyczne i dopracowane.
+
+Najważniejsza zasada: ROLL IT ma być rzeczywiście działającą grą, którą można uruchomić, grać, rozwijać, odblokowywać przedmioty i czerpać z niej przyjemność, a nie tylko oglądać jej interfejs.
+
+Koniec specyfikacji.
